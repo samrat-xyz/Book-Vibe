@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, light --prefersdark, cupcake;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+   font-family: "Work Sans", sans-serif;
+   background-color: #F3F3F3;
+}
