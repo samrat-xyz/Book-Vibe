@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router";
 
 function Navbar() {
   return (
@@ -42,7 +43,7 @@ function Navbar() {
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
           <li>
-            <a>Home</a>
+            <Link to="/">Home</Link>
           </li>
           <li>
             <a>Listed Books</a>
